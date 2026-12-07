@@ -1,0 +1,13 @@
+INSERT INTO product
+(name, description, brand, price, category, release_date, product_available, stock_quantity)
+VALUES
+('iPhone 16', 'Apple smartphone with A18 chip and advanced camera', 'Apple', 79999.00, 'Electronics', '2024-09-20', true, 25),
+('Samsung Galaxy S25', 'Samsung flagship smartphone with AMOLED display', 'Samsung', 74999.00, 'Electronics', '2025-02-07', true, 30),
+('MacBook Air M3', 'Apple laptop with M3 chip and 13-inch display', 'Apple', 114999.00, 'Laptops', '2024-03-08', true, 15),
+('Dell Inspiron 15', 'Dell laptop with Intel Core i5 processor', 'Dell', 58999.00, 'Laptops', '2024-06-15', true, 20),
+('Sony WH-1000XM5', 'Wireless noise cancelling headphones', 'Sony', 24999.00, 'Accessories', '2023-05-12', true, 40),
+('Nike Air Max', 'Comfortable sports shoes for everyday use', 'Nike', 8999.00, 'Footwear', '2024-01-10', true, 50),
+('Adidas Ultraboost', 'Premium running shoes with comfortable cushioning', 'Adidas', 12999.00, 'Footwear', '2024-04-15', true, 35),
+('Samsung 4K TV', '55 inch smart LED television with 4K resolution', 'Samsung', 54999.00, 'Electronics', '2024-08-20', true, 12),
+('Logitech MX Master 3S', 'Wireless ergonomic productivity mouse', 'Logitech', 8999.00, 'Accessories', '2022-05-24', true, 45),
+('HP Pavilion', 'HP laptop suitable for office and everyday use', 'HP', 65999.00, 'Laptops', '2024-07-10', false, 0);
